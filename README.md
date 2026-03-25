@@ -49,10 +49,6 @@ Skilled in React, JavaScript, and Web Development
 
 If you like this project, please ⭐ the repository!
 
-💡 Bonus (VERY IMPORTANT)
 
-👉 GitHub la:
 
-screenshots add pannunga
-live demo (Vercel) add pannunga
-👉 idhu unga resume ku huge boost 🔥
+
